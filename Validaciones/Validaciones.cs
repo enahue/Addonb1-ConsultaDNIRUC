@@ -37,10 +37,6 @@ namespace ConsultaDNIRUC.Validaciones
                     //Propiedades de botton
 
                     oButton.Caption = "Validar";
-                    //oItem.Top = 607;
-                    //oItem.Left= 167;
-                    //oItem.Width = 65;
-                    //oItem.Height = 19;
                     oItem.Left = cancelar.Left + cancelar.Width + 8;
                     oItem.Top = cancelar.Top;
                     oItem.Width = 80;
