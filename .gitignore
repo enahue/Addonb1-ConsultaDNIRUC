@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+# Compilación y publicación
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Pp]ublish/
+*.pubxml.user
+
+# NuGet (proyectos con packages.config)
+[Pp]ackages/
+
+# Resultados de pruebas
+[Tt]est[Rr]esults/
+*.trx
+
+# Configuración y secretos locales
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+
+# Windows
+Thumbs.db
+Desktop.ini
