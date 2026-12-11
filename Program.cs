@@ -1,18 +1,17 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using ConsultaDNIRUC.Validaciones;
+using System.Windows.Forms;
 
 namespace ConsultaDNIRUC
 {
     internal class Program
     {
+        private static Validaciones.Validaciones _validaciones;
+
+        [STAThread]
         static void Main(string[] args)
         {
-            Validaciones.Validaciones vl = new Validaciones.Validaciones();
-            Console.ReadKey();
+            _validaciones = new Validaciones.Validaciones();
+            Application.Run();
         }
     }
 }

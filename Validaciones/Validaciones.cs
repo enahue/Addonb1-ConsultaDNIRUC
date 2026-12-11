@@ -16,7 +16,15 @@ namespace ConsultaDNIRUC.Validaciones
         {
             Conex.Open();
             Conex.SBOApplication.ItemEvent += new SAPbouiCOM._IApplicationEvents_ItemEventEventHandler(SBO_Application_ItemEvent);
+            Conex.SBOApplication.AppEvent += new SAPbouiCOM._IApplicationEvents_AppEventEventHandler(SBO_Application_AppEvent);
         }
+
+        private void SBO_Application_AppEvent(SAPbouiCOM.BoAppEventTypes EventType)
+        {
+            if (EventType == SAPbouiCOM.BoAppEventTypes.aet_ShutDown)
+                System.Windows.Forms.Application.ExitThread();
+        }
+
         public void SBO_Application_ItemEvent(string FormUID, ref SAPbouiCOM.ItemEvent pVal, out bool BubbleEvent)
         {
             BubbleEvent = true;
