@@ -1,4 +1,5 @@
 ﻿using ConsultaDNIRUC.Conexion;
+using ConsultaDNIRUC.Servicio;
 using SAPbouiCOM;
 using System;
 using System.Collections.Generic;
@@ -57,7 +58,8 @@ namespace ConsultaDNIRUC.Validaciones
                     if (pVal.FormTypeEx == "134" && pVal.EventType == BoEventTypes.et_ITEM_PRESSED && pVal.ItemUID == "btnValidar" && pVal.ActionSuccess)
                     {
 
-                        Conex.SBOApplication.MessageBox("Accion de boton validar");
+                        //Conex.SBOApplication.MessageBox("Accion de boton validar");
+                        new Servicio.ConsultaDNIRUC().consultar();
                     }
                 
 
