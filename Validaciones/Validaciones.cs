@@ -59,7 +59,7 @@ namespace ConsultaDNIRUC.Validaciones
                     {
 
                         //Conex.SBOApplication.MessageBox("Accion de boton validar");
-                        new Servicio.ConsultaDNIRUC().consultar();
+                        new Servicio.ConsultaDNIRUC().consultar(FormUID);
                     }
                 
 
